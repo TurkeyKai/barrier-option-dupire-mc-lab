@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "barrier-option-dupire-mc-lab"
+version = "0.1.0"
+description = "Closed-form Reiner-Rubinstein & Brownian-bridge Monte Carlo pricer for knock-in/knock-out barrier options with in-out parity"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Kai Teng (TurkeyKai)" }]
+
+[project.scripts]
+barrier-option-dupire-mc-lab = "barrier_lab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
